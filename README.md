@@ -13,7 +13,7 @@ theme, so nothing has to be maintained here when Obsidian changes.
   get it at the next login or theme change at the latest; `~/.config/aco-obsidian/sync.sh` does it at once.
 
 ```bash
-aco install obsidian          # or: sudo pacman -S aco-arch-dotfiles-obsidian
+aco install obsidian          # or: sudo pacman -S aco-arch-dotfiles-aco-obsidian
 ```
 
-Package: `aco-arch-dotfiles-obsidian`. Dependencies: obsidian, jq, aco-theme. [MIT licence](LICENSE).
+Package: `aco-arch-dotfiles-aco-obsidian`. Dependencies: obsidian, jq, aco-theme. [MIT licence](LICENSE).
