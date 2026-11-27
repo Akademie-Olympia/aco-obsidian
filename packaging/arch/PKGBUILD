@@ -1,0 +1,17 @@
+# Package-local recipe. Stage checksummed sources with packaging/arch/build.sh.
+pkgname=aco-arch-dotfiles-obsidian
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Obsidian in the ACO theme (add-on: obsidian from Arch plus the ACO snippet in every vault)'
+arch=('any')
+url='https://github.com/Akademie-Olympia/aco-arch-dotfiles'
+license=('LicenseRef-arch-dotfiles-bundle')
+depends=('aco-arch-dotfiles-core>=0.3.0' 'aco-arch-dotfiles-aco-theme' 'obsidian' 'jq')
+optdepends=()
+options=('!strip')
+source=('payload.tar.gz')
+sha256sums=('__SOURCE_SHA256__')
+
+package() {
+    cp -a "$srcdir/usr" "$pkgdir/"
+}
