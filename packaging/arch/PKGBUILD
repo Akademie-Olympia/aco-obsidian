@@ -6,7 +6,7 @@ pkgdesc='Obsidian in the ACO theme (add-on: obsidian from Arch plus the ACO snip
 arch=('any')
 url='https://github.com/Akademie-Olympia/aco-arch-dotfiles'
 license=('LicenseRef-arch-dotfiles-bundle')
-depends=('aco-arch-dotfiles-core>=0.3.0' 'aco-arch-dotfiles-aco-theme' 'obsidian' 'jq')
+depends=('aco-arch-dotfiles-core>=0.3.0' 'aco-arch-dotfiles-aco-theme>=0.2.0' 'obsidian' 'jq')
 optdepends=()
 options=('!strip')
 source=('payload.tar.gz')
